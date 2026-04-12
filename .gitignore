@@ -1,7 +1,7 @@
 .idea/
 
 # Created by https://www.gitignore.io/api/macos,linux,django,python,pycharm
-
+./docs
 ### Django ###
 *.log
 *.pot
@@ -141,7 +141,8 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-
+*.zip
+0.origin_data/
 # PyInstaller
 #  Usually these files are written by a python script from a template
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
@@ -212,3 +213,37 @@ ENV/
 /site
 
 # End of https://www.gitignore.io/api/macos,linux,django,python,pycharm
+
+# ==========================================
+# SED Project Specific
+# ==========================================
+
+# Audio datasets and features
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.npy
+1.sythesized_data/
+
+# Pretrained model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Training logs
+logs/
+*.log
+
+# Evaluation results and figures (generated outputs)
+results/
+results_real/
+results_median/
+figures/
+figures_all/
+figures_all_pcen/
+
+# Conda / Miniconda environments
+.conda/
+miniconda/
